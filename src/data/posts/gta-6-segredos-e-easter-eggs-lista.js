@@ -30,7 +30,7 @@ export default {
           "The Immortal Man.",
           "The 1010 murals.",
           "Hurricanes.",
-          "The car linked to Brian.",
+          "Brian's green Eclipse, the Paul Walker tribute.",
           "The free pink car and garage in La Perle.",
           "The QR code poster that raises stamina.",
           "The haunted Marbelle Hotel.",
@@ -53,7 +53,7 @@ export default {
           "O Homem Imortal.",
           "Os murais 1010.",
           "Os furacões.",
-          "O carro associado a Brian.",
+          "O Eclipse verde de Brian, homenagem a Paul Walker.",
           "O carro rosa e a garagem de graça em La Perle.",
           "O cartaz com QR code que aumenta o fôlego.",
           "O hotel assombrado Marbelle.",
@@ -100,7 +100,8 @@ export default {
           "A statue of four horses near Manifest Canyon that makes the controller vibrate (GAMINGbible).",
           "Characters outside a bar discussing the Mount Chiliad mystery of GTA V (GAMINGbible).",
           "A conspiracy board of a character who became self-aware (LADbible).",
-          "A car resembling a Tesla whose autopilot takes a thief to a police station (Supercar Blondie)."
+          "A car resembling a Tesla whose autopilot takes a thief to a police station (Supercar Blondie).",
+          "A random encounter at night with a person in a fox suit under a police helicopter spotlight, whom you can help escape (Dexerto, relaying pre-launch reviewers; no reward is mentioned)."
         ],
         "pt-br": [
           "Um bloco translúcido em Lennox County que, acertado por baixo, libera chapéus (The Loadout).",
@@ -109,7 +110,8 @@ export default {
           "Uma estátua de quatro cavalos perto do Manifest Canyon que faz o controle vibrar (GAMINGbible).",
           "Personagens na porta de um bar comentando o mistério do Mount Chiliad, de GTA V (GAMINGbible).",
           "Um quadro de conspiração de um personagem que ganhou consciência (LADbible).",
-          "Um carro parecido com um Tesla cujo piloto automático leva o ladrão até a delegacia (Supercar Blondie)."
+          "Um carro parecido com um Tesla cujo piloto automático leva o ladrão até a delegacia (Supercar Blondie).",
+          "Um encontro aleatório à noite com uma pessoa fantasiada de raposa sob o holofote de um helicóptero da polícia, que você pode ajudar a fugir (Dexerto, repassando quem testou antes do lançamento; sem recompensa citada)."
         ]
       }
     },
@@ -207,6 +209,16 @@ export default {
     {
       "name": "VICE: the Little Friend SMG",
       "url": "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "Dexerto: the fox suit encounter",
+      "url": "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "Insider Gaming: Paul Walker’s Eclipse",
+      "url": "https://insider-gaming.com/paul-walker-gta-6-easter-egg/",
       "checked": "2026-11-30"
     },
     {

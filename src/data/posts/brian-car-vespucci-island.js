@@ -3,41 +3,88 @@ export default {
   publishAt: '2026-11-20T08:00:00-03:00',
   cover: 'news',
   title: {
-    en: "GTA 6: Where to Find the Car Linked to Brian on Vespucci Island",
-    'pt-br': 'GTA 6: onde encontrar o carro associado a Brian em Vespucci Island',
+    en: "GTA 6: Where to Find Brian's Green Eclipse (Paul Walker Tribute)",
+    'pt-br': 'GTA 6: onde achar o carro de Brian, a homenagem a Paul Walker',
   },
   description: {
-    en: 'A community video points to a garage in Vespucci Island, near Rialto Islands, where players can find a green-and-blue tuner car associated with Brian from Fast & Furious. The identification has not been independently verified.',
-    'pt-br': 'Um vídeo da comunidade indica uma garagem em Vespucci Island, perto de Rialto Islands, onde estaria um carro tuner verde e azul associado a Brian, de Velozes e Furiosos. A identificação ainda não foi verificada independentemente.',
+    en: 'Several outlets place a green Eclipse, a nod to Paul Walker in Fast & Furious, in a villa garage on Vespucci Island. How to get in and what is in the trunk.',
+    'pt-br': 'Vários veículos de imprensa colocam um Eclipse verde, homenagem a Paul Walker em Velozes e Furiosos, na garagem de uma mansão em Vespucci Island. Como entrar e o que há no porta-malas.',
   },
   sections: [
     {
-      h: { en: 'A community tip for car fans', 'pt-br': 'Uma dica da comunidade para quem gosta de carros' },
+      h: { en: 'The car', 'pt-br': 'O carro' },
       p: {
-        en: "A video shared by Autonewbr shows a bright green-and-blue tuner car inside a garage in GTA VI. The creator associates the vehicle with Brian from the Fast & Furious franchise and says it can be found in the residential area of Vespucci Island.\n\nThis is a community-reported discovery, not an official Rockstar confirmation. The vehicle's identity and the reference to Brian have not been independently verified by Leonida Atlas.",
-        'pt-br': 'Um vídeo publicado pela Autonewbr mostra um carro tuner verde e azul dentro de uma garagem em GTA VI. O autor associa o veículo a Brian, da franquia Velozes e Furiosos, e afirma que ele pode ser encontrado na área residencial de Vespucci Island.\n\nA descoberta foi compartilhada pela comunidade e não é uma confirmação oficial da Rockstar. A identidade do veículo e a referência a Brian ainda não foram verificadas independentemente pelo Leonida Atlas.',
+        en: `Insider Gaming, Jalopnik, Gfinity and FandomWire all report a green car modeled on the Mitsubishi Eclipse driven by Brian, Paul Walker's character in the first Fast & Furious film. FandomWire says the in-game name is Maibatsu Penumbra FF. Jalopnik points out that it is a lookalike, with different decals, rear wing and wheels from the movie car.
+
+You do not need to finish a special mission: the guides say it is available once the opening sequences are over and you can explore freely. This is a player and press find, not a guide published by Rockstar.`,
+        'pt-br': `Insider Gaming, Jalopnik, Gfinity e FandomWire relatam um carro verde inspirado no Mitsubishi Eclipse de Brian, personagem de Paul Walker no primeiro Velozes e Furiosos. O FandomWire diz que o nome dentro do jogo é Maibatsu Penumbra FF. O Jalopnik ressalta que é uma versão parecida, com adesivos, aerofólio e rodas diferentes dos do carro do filme.
+
+Não é preciso concluir nenhuma missão especial: os guias dizem que ele está disponível depois das sequências iniciais, quando dá para explorar livremente. É um achado de jogadores e da imprensa, não um guia publicado pela Rockstar.`,
       },
     },
     {
-      h: { en: 'Where the video says to look', 'pt-br': 'Onde o vídeo indica procurar' },
+      h: { en: 'How to get it', 'pt-br': 'Como pegar' },
       p: {
-        en: "According to the creator, head toward Vice City, cross the bridge in the direction of Rialto Islands and continue into the island's residential area, in Vespucci Island. Look for a garage opposite a house under construction. The video describes the house as having a black sign and a small white gate that is easy to jump over.\n\nThese directions reproduce the source's description. They have not been independently checked, so landmarks or access details may differ in-game.",
-        'pt-br': 'Segundo o autor, siga em direção a Vice City, atravesse a ponte no sentido de Rialto Islands e continue até a área residencial da ilha, em Vespucci Island. Procure uma garagem em frente a uma casa em construção. O vídeo descreve a casa como tendo uma placa preta e um portão branco pequeno, fácil de pular.\n\nAs instruções reproduzem a descrição da publicação original. O trajeto e os pontos de referência ainda não foram conferidos independentemente, então alguns detalhes podem ser diferentes no jogo.',
+        en: 'The target is a villa garage on Vespucci Island, in the Rialto Islands area of Vice City.',
+        'pt-br': 'O alvo é a garagem de uma mansão em Vespucci Island, na área das Rialto Islands, em Vice City.',
       },
       list: {
-        en: ['Area: Vespucci Island, near Rialto Islands', 'Landmark: a house under construction with a black sign', 'Garage: opposite the house, behind a small white gate'],
-        'pt-br': ['Área: Vespucci Island, perto de Rialto Islands', 'Referência: casa em construção com uma placa preta', 'Garagem: em frente à casa, atrás de um portão branco pequeno'],
+        en: [
+          'From the northern coast road, head toward the Rialto Islands and cross the bridges to Vespucci Island (route described by FandomWire).',
+          'Turn left: FandomWire points to the modern villa next to the first house around the corner, which has a luxury car parked outside. Jalopnik says that, heading toward Vice Beach, the house is on your left.',
+          'Get onto the property. According to Jalopnik, some players climbed the tall hedge and others found the driveway gate open.',
+          'Open the way to the garage. FandomWire is the only one that mentions an alarm panel on the wall to disable first.',
+          'Break the car window and hotwire it using the two analog sticks.',
+        ],
+        'pt-br': [
+          'Pela estrada do litoral norte, siga em direção às Rialto Islands e atravesse as pontes até Vespucci Island (caminho descrito pelo FandomWire).',
+          'Vire à esquerda: o FandomWire indica a mansão moderna ao lado da primeira casa depois da curva, que tem um carro de luxo parado na frente. O Jalopnik diz que, indo em direção a Vice Beach, a casa fica à esquerda.',
+          'Entre no terreno. Segundo o Jalopnik, alguns jogadores pularam a cerca viva alta e outros acharam o portão da garagem aberto.',
+          'Libere o caminho até a garagem. Só o FandomWire cita um painel de alarme na parede para desligar antes.',
+          'Quebre o vidro do carro e faça a ligação direta usando os dois analógicos.',
+        ],
       },
     },
     {
-      h: { en: 'Watch the original video', 'pt-br': 'Assista ao vídeo original' },
+      h: { en: 'The trunk surprise', 'pt-br': 'A surpresa do porta-malas' },
       p: {
-        en: "The original clip was posted by Autonewbr on Facebook. Open the source post to watch the footage and see the vehicle shown in the garage. If you visit the location in-game, treat the route as a tip from another player rather than a confirmed guide.",
-        'pt-br': 'O vídeo original foi publicado pela Autonewbr no Facebook. Acesse a publicação para assistir à gravação e ver o veículo mostrado na garagem. Se for conferir o local no jogo, considere o trajeto uma dica de outro jogador, e não um guia já confirmado.',
+        en: 'Insider Gaming and Gfinity report that opening the trunk makes a large snake jump out and attack, a joke on the Toy Story line about a snake in my boot. No money or item is mentioned, so approach it knowing it is a gag.',
+        'pt-br': 'Insider Gaming e Gfinity relatam que, ao abrir o porta-malas, uma cobra grande salta e ataca, uma brincadeira com a frase de Toy Story sobre uma cobra na bota (em inglês, "boot" também é porta-malas). Nenhum dinheiro ou item é citado, então vá sabendo que é uma piada.',
+      },
+    },
+    {
+      h: { en: 'What is uncertain', 'pt-br': 'O que é incerto' },
+      p: {
+        en: `Jalopnik says some players did not see the car on the first visit and had to come back later. The guides we read do not say whether you can keep it saved in a garage.
+
+Our first version of this page relied on a community video from Autonewbr, which showed a green-and-blue tuner car in the same area, opposite a house under construction. We have not verified that the video and the guides show exactly the same spot.`,
+        'pt-br': `O Jalopnik diz que alguns jogadores não viram o carro na primeira visita e precisaram voltar depois. Os guias que lemos não informam se dá para deixá-lo salvo em uma garagem.
+
+A primeira versão desta página se baseava em um vídeo da comunidade, da Autonewbr, que mostrava um carro tuner verde e azul na mesma região, em frente a uma casa em construção. Não verificamos se o vídeo e os guias mostram exatamente o mesmo ponto.`,
       },
     },
   ],
   sources: [
+    {
+      name: 'Insider Gaming: Paul Walker’s Eclipse location',
+      url: 'https://insider-gaming.com/paul-walker-gta-6-easter-egg/',
+      checked: '2026-11-30',
+    },
+    {
+      name: 'Jalopnik: the Fast & Furious tribute car',
+      url: 'https://www.jalopnik.com/2322396/gta-6-grand-theft-auto-paul-walker-fast-and-furious-toyota-supra-turbo-tribute/',
+      checked: '2026-11-30',
+    },
+    {
+      name: 'Gfinity: how to find the 1995 Eclipse',
+      url: 'https://www.gfinityesports.com/article/gta-6-how-to-find-the-fast-furious-1995-mitsubishi-eclipse',
+      checked: '2026-11-30',
+    },
+    {
+      name: 'FandomWire: the Paul Walker tribute',
+      url: 'https://fandomwire.com/gta-6-hidden-easter-egg-honoring-paul-walker/',
+      checked: '2026-11-30',
+    },
     {
       name: 'Autonewbr — Facebook Reel (community discovery)',
       url: 'https://www.facebook.com/share/r/1JUCC34M8m/?mibextid=wwXIfr',
@@ -46,5 +93,5 @@ export default {
     },
   ],
   tags: ['community-discovery', 'cars', 'vehicles', 'Vespucci Island', 'Rialto Islands', 'Fast & Furious'],
-  updated: '2026-11-20',
+  updated: '2026-11-30',
 };
