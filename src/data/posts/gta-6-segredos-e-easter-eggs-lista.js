@@ -3,7 +3,7 @@ export default {
   publishAt: '2026-11-26T14:30:00-03:00',
   cover: 'news',
   title: {"en": "GTA VI Secrets and Easter Eggs: The List So Far", "pt-br": "GTA 6: segredos e easter eggs encontrados até agora"},
-  description: {"en": "A spoiler-light index of discoveries reported up to November 27, 2026, with the ones still waiting for a second source.", "pt-br": "Um índice, quase sem spoilers, do que foi relatado até 27 de novembro de 2026, separando o que ainda espera segunda fonte."},
+  description: {"en": "A spoiler-light index of discoveries reported up to November 30, 2026, with the ones still waiting for a second source.", "pt-br": "Um índice, quase sem spoilers, do que foi relatado até 30 de novembro de 2026, separando o que ainda espera segunda fonte."},
   sections: [
     {
       "h": {
@@ -33,7 +33,10 @@ export default {
           "The car linked to Brian.",
           "The free pink car and garage in La Perle.",
           "The QR code poster that raises stamina.",
-          "The haunted Marbelle Hotel."
+          "The haunted Marbelle Hotel.",
+          "The optional Hell mission with a Satan fight.",
+          "The Scarface-style Little Friend SMG.",
+          "The Sheriff version of the Bison pickup (likely a bug)."
         ],
         "pt-br": [
           "O ovo no alto da torre.",
@@ -53,7 +56,30 @@ export default {
           "O carro associado a Brian.",
           "O carro rosa e a garagem de graça em La Perle.",
           "O cartaz com QR code que aumenta o fôlego.",
-          "O hotel assombrado Marbelle."
+          "O hotel assombrado Marbelle.",
+          "A missão opcional do Inferno, com luta contra Satanás.",
+          "A submetralhadora Little Friend, homenagem a Scarface.",
+          "A versão de xerife da picape Bison (provável erro do jogo)."
+        ]
+      }
+    },
+    {
+      "h": {
+        "en": "Short finds",
+        "pt-br": "Achados curtos"
+      },
+      "p": {
+        "en": "Smaller discoveries that do not need an article of their own.",
+        "pt-br": "Descobertas menores, que não precisam de um artigo próprio."
+      },
+      "list": {
+        "en": [
+          "Clown scare in the Haymarket Building, Ocean Beach: at night (about 10 PM to 2 AM), call the working elevator next to the out-of-order one with a red balloon, get in and press a floor button. ComicBook says it gives a card that can be exchanged for free underwear; The Loadout also reports the find.",
+          "Red Dead nod on the Rialto Islands: a garage in the northernmost building holds a painting of Ayauhtéotl with the jade mask from Undead Nightmare. TheGamer, KeenGamer and OnPoint 4 Gamers report it, all crediting the same post by SynthPotato; no reward is mentioned."
+        ],
+        "pt-br": [
+          "Susto do palhaço no Haymarket Building, em Ocean Beach: à noite (cerca de 22h às 2h), chame o elevador que funciona, ao lado do quebrado com um balão vermelho, entre e aperte um andar. O ComicBook diz que isso rende um cartão que pode ser trocado por roupa de baixo de graça; o The Loadout também relata o achado.",
+          "Referência a Red Dead nas Rialto Islands: uma garagem no prédio mais ao norte guarda um quadro de Ayauhtéotl com a máscara de jade de Undead Nightmare. TheGamer, KeenGamer e OnPoint 4 Gamers relatam, todos citando a mesma publicação de SynthPotato; não há recompensa citada."
         ]
       }
     },
@@ -68,7 +94,6 @@ export default {
       },
       "list": {
         "en": [
-          "A clown nod in an elevator of the Haymarket Building, West Ocean Beach, between 10 PM and 2 AM (The Loadout).",
           "A translucent block in Lennox County, hit from below, that unlocks hats (The Loadout).",
           "A Red Dead book at Brian's Marina (The Loadout).",
           "Ghosts at a lighthouse (The Loadout).",
@@ -78,7 +103,6 @@ export default {
           "A car resembling a Tesla whose autopilot takes a thief to a police station (Supercar Blondie)."
         ],
         "pt-br": [
-          "Uma referência a um palhaço no elevador do Haymarket Building, em West Ocean Beach, entre 22h e 2h (The Loadout).",
           "Um bloco translúcido em Lennox County que, acertado por baixo, libera chapéus (The Loadout).",
           "Um livro de Red Dead na Brian's Marina (The Loadout).",
           "Fantasmas em um farol (The Loadout).",
@@ -154,8 +178,43 @@ export default {
       "name": "Supercar Blondie: the Tesla-inspired car",
       "url": "https://supercarblondie.com/gta-6-tesla-inspired-car-stealing-coil-raiden/",
       "checked": "2026-11-27"
+    },
+    {
+      "name": "ComicBook: the Pennywise-style elevator",
+      "url": "https://comicbook.com/gaming/feature/gta-6-has-a-terrifying-pennywise-easter-egg-heres-how-to-find-it/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "TheGamer: the Undead Nightmare callback",
+      "url": "https://www.thegamer.com/gta-6-red-dead-redemption-undead-nightmare-easter-egg/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "KeenGamer: the Undead Nightmare painting",
+      "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "OnPoint 4 Gamers: the painting in a garage",
+      "url": "https://onpoint4gamers.com/gta-6-undead-nightmare-easter-egg-garage/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "GAMINGbible: the secret Hell mission",
+      "url": "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "VICE: the Little Friend SMG",
+      "url": "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/",
+      "checked": "2026-11-30"
+    },
+    {
+      "name": "ComicBook: the police pickup",
+      "url": "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/",
+      "checked": "2026-11-30"
     }
   ],
   tags: ["secrets", "easter-egg"],
-  updated: '2026-11-27',
+  updated: '2026-11-30',
 };
