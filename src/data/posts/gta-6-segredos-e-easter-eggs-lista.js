@@ -39,7 +39,9 @@ export default {
           "The Sheriff version of the Bison pickup (likely a bug).",
           "The By Invitation Only side mission in Capri.",
           "The Evergreen Cabin room with code 7304.",
-          "The free private jet from the Cellerica quest."
+          "The free private jet from the Cellerica quest.",
+          "The Liberty City postcard and the Platypus IV ship.",
+          "The unsolved Hollow Earth puzzle."
         ],
         "pt-br": [
           "O ovo no alto da torre.",
@@ -65,7 +67,9 @@ export default {
           "A versão de xerife da picape Bison (provável erro do jogo).",
           "A missão paralela By Invitation Only, em Capri.",
           "A sala da cabana Evergreen, com a senha 7304.",
-          "O jatinho de graça das missões Cellerica."
+          "O jatinho de graça das missões Cellerica.",
+          "O cartão-postal de Liberty City e o navio Platypus IV.",
+          "O enigma sem solução da Terra Oca."
         ]
       }
     },
@@ -161,6 +165,16 @@ export default {
     }
   ],
   sources: [
+    {
+      "name": "ScreenRant: the Platypus IV ship",
+      "url": "https://screenrant.com/gta-6-liberty-city-platypus-ship-street-trash-gta-4-remake/",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "ScreenRant: the Hollow Earth mystery",
+      "url": "https://screenrant.com/gta-6-hollow-earth-mystery-explainer",
+      "checked": "2026-12-11"
+    },
     {
       "name": "The Loadout: 23 secrets players have found",
       "url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
