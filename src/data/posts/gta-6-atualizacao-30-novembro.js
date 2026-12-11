@@ -3,14 +3,39 @@ export default {
   publishAt: '2026-11-30T10:00:00-03:00',
   cover: 'news',
   title: {
-    en: 'GTA VI November 30 Update: What Title Update 930.087.001 Fixes',
-    'pt-br': 'Atualização do GTA 6 de 30/11: o que a versão 930.087.001 corrige',
+    en: 'GTA VI Updates of December 8 and November 30: What Was Fixed',
+    'pt-br': 'Atualizações do GTA 6 de 8/12 e 30/11: o que foi corrigido',
   },
   description: {
-    en: 'Rockstar Support published notes with a long list of fixes for PS5 and Xbox Series X|S. A spoiler-free summary, plus download size as reported.',
-    'pt-br': 'O Suporte da Rockstar publicou notas com uma longa lista de correções para PS5 e Xbox Series X|S. Um resumo sem spoilers, com o tamanho relatado do download.',
+    en: 'A smaller patch on December 8 followed the long list of November 30. A spoiler-free summary of both, with download sizes as reported.',
+    'pt-br': 'Uma correção menor em 8/12 veio depois da longa lista de 30/11. Um resumo sem spoilers das duas, com o tamanho relatado dos downloads.',
   },
   sections: [
+    {
+      h: { en: 'December 8 patch', 'pt-br': 'Correção de 8 de dezembro' },
+      p: {
+        en: 'On December 8, 2026, Rockstar added a new, shorter entry to the top of the same Support article. It fixes three story missions that could stop progressing, which we do not name here to avoid spoilers, and the items below. Insider Gaming reports a download of 612 MB on PS5 and 1.77 GB on Xbox; the official notes do not state a size.',
+        'pt-br': 'Em 8 de dezembro de 2026, a Rockstar acrescentou uma entrada nova e mais curta no topo do mesmo artigo de suporte. Ela corrige três missões da história que podiam parar de avançar, cujos nomes não citamos para evitar spoilers, e os itens abaixo. O Insider Gaming informa download de 612 MB no PS5 e 1,77 GB no Xbox; as notas oficiais não informam o tamanho.',
+      },
+      list: {
+        en: [
+          'Improvements to autosaves that were not working as expected.',
+          'A graphics problem with the heat haze effect.',
+          'Player characters appearing merged or invisible.',
+          'Being stuck in Joey’s Mod Shop, or clipping through the map while using the in-game phone.',
+          'Wanted levels not being applied correctly.',
+          'Wrong links on store tiles, objects popping in at a distance and in-game text in several languages.',
+        ],
+        'pt-br': [
+          'Melhorias no salvamento automático, que não funcionava como esperado.',
+          'Um problema gráfico no efeito de ondas de calor.',
+          'Personagens do jogador aparecendo fundidos ou invisíveis.',
+          'Ficar preso na oficina Joey’s Mod Shop, ou atravessar o mapa ao usar o celular do jogo.',
+          'Nível de procurado aplicado de forma errada.',
+          'Links errados na loja, objetos surgindo de repente à distância e textos do jogo em vários idiomas.',
+        ],
+      },
+    },
     {
       h: { en: 'The update', 'pt-br': 'A atualização' },
       p: {
@@ -104,7 +129,7 @@ O VICE destaca o conserto do clima, já que um ciclo travado podia impedir a chu
       name: 'Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)',
       url: 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s',
       quote: '"Fixed multiple issues that resulted in the player being stuck on a black screen"',
-      checked: '2026-11-30',
+      checked: '2026-12-11',
     },
     {
       name: 'Insider Gaming: title update patch notes and file size',
@@ -121,7 +146,12 @@ O VICE destaca o conserto do clima, já que um ciclo travado podia impedir a chu
       url: 'https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/',
       checked: '2026-11-30',
     },
+    {
+      name: 'Insider Gaming: patch history and December 8 download size',
+      url: 'https://insider-gaming.com/gta-6-patch-notes/',
+      checked: '2026-12-11',
+    },
   ],
   tags: ['update', 'patch', 'troubleshooting'],
-  updated: '2026-11-30',
+  updated: '2026-12-11',
 };

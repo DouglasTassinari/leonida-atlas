@@ -3,7 +3,7 @@ export default {
   publishAt: '2026-11-26T14:30:00-03:00',
   cover: 'news',
   title: {"en": "GTA VI Secrets and Easter Eggs: The List So Far", "pt-br": "GTA 6: segredos e easter eggs encontrados até agora"},
-  description: {"en": "A spoiler-light index of discoveries reported up to November 30, 2026, with the ones still waiting for a second source.", "pt-br": "Um índice, quase sem spoilers, do que foi relatado até 30 de novembro de 2026, separando o que ainda espera segunda fonte."},
+  description: {"en": "A spoiler-light index of discoveries reported up to December 11, 2026, with the ones still waiting for a second source.", "pt-br": "Um índice, quase sem spoilers, do que foi relatado até 11 de dezembro de 2026, separando o que ainda espera segunda fonte."},
   sections: [
     {
       "h": {
@@ -36,7 +36,10 @@ export default {
           "The haunted Marbelle Hotel.",
           "The optional Hell mission with a Satan fight.",
           "The Scarface-style Little Friend SMG.",
-          "The Sheriff version of the Bison pickup (likely a bug)."
+          "The Sheriff version of the Bison pickup (likely a bug).",
+          "The By Invitation Only side mission in Capri.",
+          "The Evergreen Cabin room with code 7304.",
+          "The free private jet from the Cellerica quest."
         ],
         "pt-br": [
           "O ovo no alto da torre.",
@@ -59,7 +62,10 @@ export default {
           "O hotel assombrado Marbelle.",
           "A missão opcional do Inferno, com luta contra Satanás.",
           "A submetralhadora Little Friend, homenagem a Scarface.",
-          "A versão de xerife da picape Bison (provável erro do jogo)."
+          "A versão de xerife da picape Bison (provável erro do jogo).",
+          "A missão paralela By Invitation Only, em Capri.",
+          "A sala da cabana Evergreen, com a senha 7304.",
+          "O jatinho de graça das missões Cellerica."
         ]
       }
     },
@@ -101,7 +107,9 @@ export default {
           "Characters outside a bar discussing the Mount Chiliad mystery of GTA V (GAMINGbible).",
           "A conspiracy board of a character who became self-aware (LADbible).",
           "A car resembling a Tesla whose autopilot takes a thief to a police station (Supercar Blondie).",
-          "A random encounter at night with a person in a fox suit under a police helicopter spotlight, whom you can help escape (Dexerto, relaying pre-launch reviewers; no reward is mentioned)."
+          "A random encounter at night with a person in a fox suit under a police helicopter spotlight, whom you can help escape (Dexerto, relaying pre-launch reviewers; no reward is mentioned).",
+          "A Devil’s Rope Gauntlet, a muscle car wrapped in barbed wire, parked at a gang hideout (Hog Stars Garage) in Ambrosia, Kelly County. Clear the area and drive off; registering it costs US$ 8,500 (Insider Gaming).",
+          "A distorted voice near the end of Michael Bibi’s Rhythm of the Night on CircoLoco Records Radio, speaking of a place past the marshes. Nobody has publicly solved it (Entertainment Weekly, via Yahoo)."
         ],
         "pt-br": [
           "Um bloco translúcido em Lennox County que, acertado por baixo, libera chapéus (The Loadout).",
@@ -111,7 +119,9 @@ export default {
           "Personagens na porta de um bar comentando o mistério do Mount Chiliad, de GTA V (GAMINGbible).",
           "Um quadro de conspiração de um personagem que ganhou consciência (LADbible).",
           "Um carro parecido com um Tesla cujo piloto automático leva o ladrão até a delegacia (Supercar Blondie).",
-          "Um encontro aleatório à noite com uma pessoa fantasiada de raposa sob o holofote de um helicóptero da polícia, que você pode ajudar a fugir (Dexerto, repassando quem testou antes do lançamento; sem recompensa citada)."
+          "Um encontro aleatório à noite com uma pessoa fantasiada de raposa sob o holofote de um helicóptero da polícia, que você pode ajudar a fugir (Dexerto, repassando quem testou antes do lançamento; sem recompensa citada).",
+          "A Devil’s Rope Gauntlet, um carro esportivo envolto em arame farpado, parada em um esconderijo de gangue (Hog Stars Garage) em Ambrosia, Kelly County. Limpe a área e saia dirigindo; registrar custa US$ 8.500 (Insider Gaming).",
+          "Uma voz distorcida perto do fim de Rhythm of the Night, de Michael Bibi, na CircoLoco Records Radio, falando de um lugar além dos pântanos. Ninguém resolveu publicamente (Entertainment Weekly, via Yahoo)."
         ]
       }
     },
@@ -225,8 +235,18 @@ export default {
       "name": "ComicBook: the police pickup",
       "url": "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/",
       "checked": "2026-11-30"
+    },
+    {
+      "name": "Insider Gaming: the Devil’s Rope Gauntlet",
+      "url": "https://insider-gaming.com/bravado-devils-rope-gauntlet-gta-6/",
+      "checked": "2026-12-11"
+    },
+    {
+      "name": "Yahoo (Entertainment Weekly): the hidden radio message",
+      "url": "https://uk.news.yahoo.com/gta-vi-players-discover-creepy-180945620.html",
+      "checked": "2026-12-11"
     }
   ],
   tags: ["secrets", "easter-egg"],
-  updated: '2026-11-30',
+  updated: '2026-12-11',
 };
